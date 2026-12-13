@@ -45,6 +45,7 @@ section{border-top:1px solid var(--line);padding-block:clamp(56px,9vw,112px)}
 .clients a:hover{padding-left:12px}
 .clients a:hover small{color:var(--ink)}
 @media(prefers-reduced-motion:reduce){.clients a{transition:none}}
+@media(max-width:640px){.clients a{flex-direction:column;align-items:flex-start;gap:4px}}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:28px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}.hero svg{max-width:220px;justify-self:start;order:-1}.services{grid-template-columns:repeat(2,minmax(0,1fr))}}

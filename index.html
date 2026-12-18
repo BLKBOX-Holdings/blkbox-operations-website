@@ -21,6 +21,7 @@ h1{font-size:clamp(36px,6vw,64px);line-height:1.04;font-weight:600;letter-spacin
 h2{font-size:15px;font-weight:500;color:var(--mute);margin-bottom:28px}
 a{color:inherit;text-decoration:none}
 .nw{white-space:nowrap}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
 .cube{fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round}
@@ -73,7 +74,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <h1>We run the operations behind <span class="nw">e-commerce</span> brands.</h1>
       <p>BLKBOX Operations is an embedded operations team for online retailers. We handle the day-to-day work of running a store so founders can focus on product and growth.</p>
     </div>
-    <svg viewBox="0 0 100 100" role="img" aria-label="BLKBOX cube logo"><path class="cube" stroke-width="1.1" d="M50 12L82 28V72L50 88L18 72V28Z M18 28L50 44L82 28 M50 44V88"/></svg>
+    <svg viewBox="0 0 100 100" aria-hidden="true"><path class="cube" stroke-width="1.1" d="M50 12L82 28V72L50 88L18 72V28Z M18 28L50 44L82 28 M50 44V88"/></svg>
   </div>
 </div>
 
@@ -97,12 +98,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <div class="wrap">
     <h2>Some of our clients</h2>
     <ul class="clients">
-      <li><a href="https://www.electricbikerevolution.com/" target="_blank" rel="nofollow noopener noreferrer">Electric Bike Revolution <small>electricbikerevolution.com &#8599;</small></a></li>
-      <li><a href="https://extremewellnesssupply.com/" target="_blank" rel="nofollow noopener noreferrer">Extreme Wellness Supply <small>extremewellnesssupply.com &#8599;</small></a></li>
-      <li><a href="https://slimmfilter.com/" target="_blank" rel="nofollow noopener noreferrer">SlimmFilter <small>slimmfilter.com &#8599;</small></a></li>
-      <li><a href="https://www.soulceramics.com/" target="_blank" rel="nofollow noopener noreferrer">Soul Ceramics <small>soulceramics.com &#8599;</small></a></li>
-      <li><a href="https://thehomeselection.com/" target="_blank" rel="nofollow noopener noreferrer">The Home Selection <small>thehomeselection.com &#8599;</small></a></li>
-      <li><a href="https://zenconcessions.com/" target="_blank" rel="nofollow noopener noreferrer">Zen Concessions <small>zenconcessions.com &#8599;</small></a></li>
+      <li><a href="https://www.electricbikerevolution.com/" target="_blank" rel="nofollow noopener noreferrer">Electric Bike Revolution <small>electricbikerevolution.com <span aria-hidden="true">&#8599;</span><span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a href="https://extremewellnesssupply.com/" target="_blank" rel="nofollow noopener noreferrer">Extreme Wellness Supply <small>extremewellnesssupply.com <span aria-hidden="true">&#8599;</span><span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a href="https://slimmfilter.com/" target="_blank" rel="nofollow noopener noreferrer">SlimmFilter <small>slimmfilter.com <span aria-hidden="true">&#8599;</span><span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a href="https://www.soulceramics.com/" target="_blank" rel="nofollow noopener noreferrer">Soul Ceramics <small>soulceramics.com <span aria-hidden="true">&#8599;</span><span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a href="https://thehomeselection.com/" target="_blank" rel="nofollow noopener noreferrer">The Home Selection <small>thehomeselection.com <span aria-hidden="true">&#8599;</span><span class="sr"> (opens in a new tab)</span></small></a></li>
+      <li><a href="https://zenconcessions.com/" target="_blank" rel="nofollow noopener noreferrer">Zen Concessions <small>zenconcessions.com <span aria-hidden="true">&#8599;</span><span class="sr"> (opens in a new tab)</span></small></a></li>
     </ul>
   </div>
 </section>
